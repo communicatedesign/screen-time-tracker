@@ -1,0 +1,7 @@
+# Kept on this computer only
+docs/
+prototype/
+.claude/
+
+.DS_Store
+node_modules/

@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Screen Time Tracker",
+  "short_name": "Screen Time",
+  "description": "Fill in your screen time, light up the bulbs and see what Bulby thinks.",
+  "lang": "en-GB",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#7ccaf0",
+  "theme_color": "#7ccaf0",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

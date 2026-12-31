@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Screen Time Tracker</title>
+<meta name="description" content="Fill in your screen time, light up the bulbs and see what Bulby thinks.">
+<meta name="theme-color" content="#7ccaf0">
+<meta name="apple-mobile-web-app-title" content="Screen Time">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="sky">
+<script>try{document.body.dataset.theme=JSON.parse(localStorage.getItem('screen-time-tracker')).theme}catch{}</script>
+<div id="scene" aria-hidden="true"></div>
+<main id="app"></main>
+<dialog id="dlg" aria-label="Change my sheet"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
